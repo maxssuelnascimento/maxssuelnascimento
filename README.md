@@ -1,45 +1,59 @@
 
-# Maxssuel Nascimento da Silva
+<h1 align="center">Maxssuel Nascimento da Silva</h1>
 
-**Software Engineering Student | Front-end Development | IT Support Analyst**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=2000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Front-end+Development;IT+Support+Analyst" alt="Professional introduction" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/maxssuelnascimento/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 ## Sobre mim
 
 Estudante de Engenharia de Software na UniCatólica e Analista de Suporte Técnico na Maxdata.
 
-Possuo experiência em suporte e implantação de sistemas ERP, banco de dados SQL, diagnóstico e resolução de problemas técnicos.
+Experiência em suporte e implantação de sistemas ERP, banco de dados SQL, diagnóstico e resolução de problemas técnicos.
 
-Desenvolvo projetos próprios com foco em desenvolvimento web, integração de sistemas e aprimoramento das minhas habilidades em programação.
+Dedico-me ao desenvolvimento de aplicações web e projetos próprios, buscando aprimorar meus conhecimentos e construir soluções funcionais.
 
 ## Tecnologias e ferramentas
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,git,github,vscode&theme=dark&perline=8" alt="Tecnologias"/>
+</p>
 
-## Áreas de interesse
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=58A6FF)
 
-- Engenharia de Software
-- Desenvolvimento Front-end
-- Desenvolvimento de aplicações web
-- Banco de dados e integração de APIs
-- Arquitetura de software
+## Experiência profissional
+
+**Analista de Suporte Técnico | Maxdata**
+
+- Suporte e implantação de sistemas ERP.
+- Consultas e análise de informações em banco de dados SQL.
+- Diagnóstico e resolução de problemas técnicos.
+- Testes e validação de funcionalidades.
 
 ## Formação acadêmica
 
-**Bacharelado em Engenharia de Software**  
+**Bacharelado em Engenharia de Software**
+
 UniCatólica — 2026 a 2029 (previsão)
 
-## Contato profissional
+## Atividade no GitHub
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxssuelnascimento/)
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=maxssuelnascimento&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=maxssuelnascimento&theme=github-dark-blue&hide_border=true" alt="GitHub Contributions"/>
+</p>
 
 ---
 
-Em constante aprendizado e evolução na área de tecnologia.
+<p align="center">
+  <i>Continuous learning. Building solutions. Engineering the future.</i>
+</p>
